@@ -27,7 +27,7 @@
 - 🌲 Interesado en soluciones analíticas para la **predicción de riesgo de incendios forestales** y gestión de riesgos.
 - 🌱 Aprendiendo y profundizando en análisis de datos, despliegue de modelos e IA aplicada.
 - 💬 Pregúntame sobre **Python, Ciencia de Datos y Machine Learning**.
-- 📫 Cómo contactarme: *(edita aquí y agrega tu correo o LinkedIn)*
+- 📫 Cómo contactarme: *(e-mail: wlange@live.com.ar o LinkedIn: www.linkedin.com/in/waldelino-lange-390829446)*
 
 ---
 
